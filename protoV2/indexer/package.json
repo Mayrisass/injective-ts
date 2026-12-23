@@ -8,8 +8,8 @@
     "build:cjs": "tsup --format cjs"
   },
   "devDependencies": {
-    "tsup": "^8.0.0",
-    "glob": "^11.0.3",
+    "tsup": "^9.0.0",
+    "glob": "^14.0.6",
     "protoc": "^32.0.0",
     "typescript": "^5.0.0",
     "@protobuf-ts/plugin": "^2.11.1",
