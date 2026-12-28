@@ -7284,7 +7284,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.16:
-    resolution: {integrity: sha512-56adEpPMouktRlBLXiaYFFzZ/3+JXa8P9n7WbR+ibIjtviN55mEaOkiysCnPnWm+7kkui1Dn8J9l+g6zV8731w==}
+    resolution: {integrity: sha512-NnQEKbRRAS4YX27oz5W27CJLic7/RtnvmO7PZak2KJ2rJbTgkR9KP5esX19YAqaSkbWKi0vjmWvzTbbYJd8zeg==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.16/54a96110-2c50-4d0f-9b4f-74a07f04bde5/80b48d51-4762-4d2d-ac9c-35ec55239cae/tar-7.5.16.tgz}
     engines: {node: '>=18'}
 
   text-extensions@1.9.0:
@@ -7819,7 +7819,7 @@ packages:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
 
   websocket-driver@0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/454f8e82-5828-48dc-98ad-c1ccc6cd01d4/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
 
   websocket-extensions@0.1.4:
